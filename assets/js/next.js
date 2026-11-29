@@ -1091,11 +1091,13 @@
     const wire = $(".lightbox__wv", lb), cv = $(".lightbox__cv", lb), wcv = $(".lightbox__wire", lb);
     const cx = cv.getContext("2d"), wcx = wcv.getContext("2d");
     const lastT = new Map();
+    // canvases take each piece's own shape (square, vertical, 16:9), never a forced frame
+    const fit = (c, w, h) => { if (c.width === w && c.height === h) return; c.width = w; c.height = h; c.style.aspectRatio = w + " / " + h; };
     const draw = (vid, c, ctx) => {
       if (vid.readyState < 2 || vid.seeking || !vid.videoWidth) return;
       if (lastT.get(vid) === vid.currentTime) return;
       lastT.set(vid, vid.currentTime);
-      if (c.width !== vid.videoWidth) { c.width = vid.videoWidth; c.height = vid.videoHeight; }
+      fit(c, vid.videoWidth, vid.videoHeight);
       ctx.drawImage(vid, 0, 0, c.width, c.height);
     };
     const tick = () => {
@@ -1140,7 +1142,7 @@
         if (a.video) {
           lbImg.hidden = true; lbImg.removeAttribute("src");
           lbVid.hidden = false; lbVid.poster = img(a.poster); cv.hidden = false; lastT.delete(lbVid);
-          { const pi = new Image(); pi.onload = () => { if (lastT.has(lbVid)) return; cx.drawImage(pi, 0, 0, cv.width, cv.height); }; pi.src = img(a.poster); }   // poster until the first frame
+          { const pi = new Image(); pi.onload = () => { if (lastT.has(lbVid)) return; fit(cv, pi.naturalWidth, pi.naturalHeight); cx.drawImage(pi, 0, 0, cv.width, cv.height); }; pi.src = img(a.poster); }   // poster until the first frame
           lbVid.src = ROOT + "assets/" + a.video; lbVid.play().catch(() => {});
           view.hidden = !a.wire; resetWire();
           if (a.wire) { wire.src = ROOT + "assets/" + a.wire; wire.preload = "auto"; wire.load(); } else wire.removeAttribute("src");

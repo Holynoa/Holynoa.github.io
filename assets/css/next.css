@@ -411,7 +411,7 @@ html[data-lights="on"] .p-media__frame { background: transparent; }
 .lightbox [hidden] { display: none; }
 .lightbox > img, .lightbox > video, .lightbox > canvas { grid-area: 1 / 1; }
 .lightbox > video { opacity: 0; pointer-events: none; }   /* the canvases show them */
-.lightbox canvas { height: auto; aspect-ratio: 16 / 9; }
+.lightbox canvas { height: auto; }
 .lightbox__wire {
   pointer-events: none;
   -webkit-mask-image: linear-gradient(to right, #000 44%, transparent 56%); mask-image: linear-gradient(to right, #000 44%, transparent 56%);
