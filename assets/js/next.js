@@ -1204,7 +1204,7 @@
     { title: "Timeline", timeline: true },
     { title: "Experience", rows: [
       ["2026 → Now", "Creative Specialist · Schemathics", "Lead the team's day-to-day creative work at a performance-marketing company. Create paid-social ads built around ROI and KPIs (CTR, CPA, ROAS), including winning creatives that beat the account benchmarks and get scaled. Shape creative concepts across design, motion and generative AI, and build internal tools with AI (Claude, MCP servers) that speed up production."],
-      ["2024 → 2025", "Motion Designer · Kulaitzuv, HIT student magazine", "Animated story transitions, Reels animations and promotional content across the college."],
+      ["2024 → 2025", "Motion Designer · Kulaitzuv, HIT student magazine", "Designed motion graphics and animated content for the magazine\'s social media, including Reels, and promotional visuals displayed across campus."],
       ["2019 → 2025", "Freelance Graphic Designer", "Editorial and print (company magazines, product catalogs), branding, social, newsletter and LinkedIn content for companies."],
     ] },
     { title: "Education", rows: [
@@ -1259,7 +1259,7 @@
                 <button class="cvx__toggle" type="button" aria-expanded="false" aria-controls="cvx-body">
                   <span class="cvx__t">Resume</span><span class="cvx__state mono"><span class="cvx__open">Expand</span><span class="cvx__close">Collapse</span><i aria-hidden="true"></i></span>
                 </button>
-                <a class="cvx__pdf mono" href="${asset("Resume-Noa-Yaakobovitz.pdf")}?v=20261201h" download data-cursor="pdf">PDF ↓</a>
+                <a class="cvx__pdf mono" href="${asset("Resume-Noa-Yaakobovitz.pdf")}?v=20261201i" download data-cursor="pdf">PDF ↓</a>
               </div>
               <div class="cvx__body" id="cvx-body" inert>
                 <div class="cvx__inner">
