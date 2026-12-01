@@ -31,7 +31,7 @@
 html, body { margin: 0; background: var(--paper); }
 body {
   width: 210mm; height: 297mm; overflow: hidden; position: relative;
-  padding: 11mm 15mm 9mm;
+  padding: 10mm 15mm 7.5mm;
   color: var(--ink);
   font: 400 8.7pt/1.42 "Geist", Helvetica, Arial, sans-serif;
   -webkit-print-color-adjust: exact; print-color-adjust: exact;
@@ -44,7 +44,7 @@ p, ul { margin: 0; }
 .it { font-family: "Lingo Italic", "Geist", sans-serif; font-weight: 400; }
 
 /* ---------- head ---------- */
-.head { display: grid; grid-template-columns: 1fr 17mm; gap: 8mm; align-items: end; padding-bottom: 4.5mm; border-bottom: 1px solid var(--ink); }
+.head { display: grid; grid-template-columns: 1fr 17mm; gap: 8mm; align-items: end; padding-bottom: 4mm; border-bottom: 1px solid var(--ink); }
 .noa { width: 17mm; margin-bottom: 0.5mm; }
 .noa svg { display: block; width: 100%; height: auto; }
 .px-noa__blink { display: none; }
@@ -57,14 +57,14 @@ h1 .px { font-size: 0.96em; }
 .contact i { font-style: normal; color: var(--pink-ink); padding: 0 1.4mm; }
 
 /* ---------- sections ---------- */
-section { margin-top: 3.6mm; }
+section { margin-top: 3.2mm; }
 h2 { margin: 0 0 2.2mm; display: flex; align-items: center; gap: 2mm; color: var(--pink-ink); font-family: "Geist Mono", ui-monospace, monospace; font-size: 7pt; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; }
 h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 
 .summary p { font-size: 9.5pt; line-height: 1.45; color: var(--body); }
 .summary b { color: var(--ink); font-weight: 500; }
 
-.role { padding: 2mm 0 2.2mm; border-top: 1px solid var(--line); }
+.role { padding: 1.7mm 0 1.9mm; border-top: 1px solid var(--line); }
 .role:first-of-type { border-top: 0; padding-top: 0; }
 .role__h { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
 .role__h b { font-size: 10pt; font-weight: 500; }
@@ -104,7 +104,7 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 
 <section class="summary">
   <h2>Summary</h2>
-  <p>Visual and motion designer working where design meets technology. At <b>Schemathics</b> I lead generative-AI creative projects end to end and build internal tools that speed up the team's production. I know today's image and video models in depth and choose the right one for each brief. Background in branding, editorial, print and motion; <b>B.Des. Visual Communication, HIT 2025</b>, where my final project <b>Anemoia</b> received the <b>Outstanding Project</b> award.</p>
+  <p>Visual and motion designer working where design meets technology. At <b>Schemathics</b>, a performance-marketing company, I lead generative-AI creative projects for paid campaigns and build internal tools that speed up the team's production. I know today's image and video models in depth and choose the right one for each brief. Background in branding, editorial, print and motion; <b>B.Des. Visual Communication, HIT 2025</b>, where my final project <b>Anemoia</b> received the <b>Outstanding Project</b> award.</p>
 </section>
 
 <section>
@@ -113,6 +113,7 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
     <div class="role__h"><span><b>Creative Specialist</b> <em>· Schemathics</em></span><span class="mono">2026 – Present</span></div>
     <ul>
       <li>Run generative-AI creative projects from concept to delivery: brief, model choice, image and video generation, editing and final assets.</li>
+      <li>Create paid-social ads (video and static) for lead-generation campaigns in finance and insurance, including winning creatives: ads that beat the account's performance benchmarks and were scaled.</li>
       <li>Lead the team's day-to-day creative work: set direction, review output and guide teammates on AI tools and workflows.</li>
       <li>Build internal tools and interfaces with AI-assisted development (Claude, MCP servers) that automate and speed up creative production.</li>
       <li>Test and compare image and video models hands-on, and choose the right one for each brief based on its strengths and limits.</li>
@@ -144,7 +145,8 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 <section>
   <h2>Skills</h2>
   <dl class="skills">
-    <dt class="mono">Generative AI</dt><dd>Platforms: Higgsfield, Runway, Midjourney · Video models: Kling, Seedance · model evaluation and selection · prompt design · AI image and video production</dd>
+    <dt class="mono">Generative AI</dt><dd>Platforms: Higgsfield, Runway, Midjourney · Video models: Kling, Seedance · model evaluation and selection · prompt design</dd>
+    <dt class="mono">Performance</dt><dd>Paid-social ad creative · creative testing and iteration · winning-creative analysis · lead-generation funnels</dd>
     <dt class="mono">AI &amp; tech</dt><dd>Claude and other LLMs · MCP servers · AI-assisted building of internal tools and web interfaces</dd>
     <dt class="mono">Design</dt><dd>Brand identity · motion graphics · editorial and print · social and digital content · UX/UI · post-production and compositing</dd>
     <dt class="mono">Software</dt><dd>Adobe Creative Cloud (After Effects, Premiere Pro, Photoshop, Illustrator, InDesign) · DaVinci Resolve · Figma</dd>
@@ -156,7 +158,6 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
   <h2>Selected projects</h2>
   <p class="proj"><a href="https://holynoa.com/work/anemoia/"><b>Anemoia</b><span class="mono">2025 · AI video installation</span>Six CRT monitors where AI rebuilds a half-forgotten childhood, with text and sound.</a></p>
   <p class="proj"><a href="https://holynoa.com/work/xhibit/"><b>Xhibit</b><span class="mono">2024 · UX/UI</span>Desktop software for real-time control of immersive exhibitions.</a></p>
-  <p class="proj"><a href="https://holynoa.com/work/clarity/"><b>Clarity</b><span class="mono">2024 · Branding</span>Identity, packaging, landing page and posters for a conceptual drink line.</a></p>
 </section>
 
 <footer class="foot mono">
