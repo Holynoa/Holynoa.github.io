@@ -1203,9 +1203,9 @@
   const CV = [
     { title: "Timeline", timeline: true },
     { title: "Experience", rows: [
-      ["2026 → Now", "Creative Specialist · Schemathics", "Lead the team's day-to-day creative work at a performance-marketing company. Create paid-social ads built around ROI and KPIs (CTR, CPA, ROAS), and find winning creatives that outperform the account benchmarks by understanding how ad-platform algorithms test and deliver creative. Own concepts from idea to final asset across design, motion and generative AI, and build internal tools with AI (Claude, MCP servers) that speed up production."],
+      ["2026 → Now", "Creative Specialist · Schemathics", "Lead the team's day-to-day creative work at a performance-marketing company. Create paid-social ads built around ROI and KPIs (CTR, CPA, ROAS), including winning creatives that beat the account benchmarks and get scaled. Own concepts from idea to final asset across design, motion and generative AI, and build internal tools with AI (Claude, MCP servers) that speed up production."],
       ["2024 → 2025", "Motion Designer · Kulaitzuv, HIT student magazine", "Animated story transitions, Reels animations and promotional content across the college."],
-      ["2019 → 2025", "Freelance Graphic Designer", "Editorial and print (company magazines, product catalogs), branding, social, newsletter and LinkedIn content for companies in insurance and industrial equipment."],
+      ["2019 → 2025", "Freelance Graphic Designer", "Editorial and print (company magazines, product catalogs), branding, social, newsletter and LinkedIn content for companies."],
     ] },
     { title: "Education", rows: [
       ["Class of 2025", "B.Des. Visual Communication · HIT", "Holon Institute of Technology. Final project Anemoia received the Outstanding Project award at the 2025 graduate exhibition."],
@@ -1222,7 +1222,7 @@
     { title: "Tools", rows: [
       ["AI platforms", "Higgsfield · Runway · Midjourney"],
       ["AI models", "Kling · Seedance · model evaluation and selection"],
-      ["Performance", "Paid-social ad creative · KPIs and ROI (CTR, CPA, ROAS) · ad-platform algorithms · finding winning creatives · lead-generation funnels"],
+      ["Performance", "Paid-social ad creative · KPIs and ROI (CTR, CPA, ROAS) · winning-creative analysis · lead-generation funnels"],
       ["AI & tech", "Claude and other LLMs · MCP servers · AI-assisted internal tools"],
       ["Adobe", "After Effects · Premiere Pro · Illustrator · Photoshop · InDesign"],
       ["Other", "DaVinci Resolve · Figma"],
@@ -1259,7 +1259,7 @@
                 <button class="cvx__toggle" type="button" aria-expanded="false" aria-controls="cvx-body">
                   <span class="cvx__t">Resume</span><span class="cvx__state mono"><span class="cvx__open">Expand</span><span class="cvx__close">Collapse</span><i aria-hidden="true"></i></span>
                 </button>
-                <a class="cvx__pdf mono" href="${asset("Resume-Noa-Yaakobovitz.pdf")}?v=20261201f" download data-cursor="pdf">PDF ↓</a>
+                <a class="cvx__pdf mono" href="${asset("Resume-Noa-Yaakobovitz.pdf")}?v=20261201g" download data-cursor="pdf">PDF ↓</a>
               </div>
               <div class="cvx__body" id="cvx-body" inert>
                 <div class="cvx__inner">
