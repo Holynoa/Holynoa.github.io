@@ -1257,7 +1257,7 @@
                 <button class="cvx__toggle" type="button" aria-expanded="false" aria-controls="cvx-body">
                   <span class="cvx__t">Resume</span><span class="cvx__state mono"><span class="cvx__open">Expand</span><span class="cvx__close">Collapse</span><i aria-hidden="true"></i></span>
                 </button>
-                <a class="cvx__pdf mono" href="${asset("Resume-Noa-Yaakobovitz.pdf")}" download data-cursor="pdf">PDF ↓</a>
+                <a class="cvx__pdf mono" href="${asset("Resume-Noa-Yaakobovitz.pdf")}?v=20261201" download data-cursor="pdf">PDF ↓</a>
               </div>
               <div class="cvx__body" id="cvx-body" inert>
                 <div class="cvx__inner">
