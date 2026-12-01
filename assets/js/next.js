@@ -1197,17 +1197,18 @@
     { y: "2019", at: 2019, events: ["Starts freelancing: branding and product design"] },
     { y: "2023", at: 2023, events: [] },
     { y: "2024", at: 2024, events: ["Joins Kulaitzuv Magazine as a motion designer"] },
-    { y: "2025", at: 2025, events: ["Graduates from HIT, B.Des. Visual Communication, with high honors", "Wraps up at Kulaitzuv Magazine"] },
-    { y: "Now", at: 2026, events: ["Freelance visual designer"] },
+    { y: "2025", at: 2025, events: ["Graduates from HIT, B.Des. Visual Communication", "Anemoia receives an Excellence Award at the graduate exhibition", "Wraps up at Kulaitzuv Magazine and closes out freelance work"] },
+    { y: "2026", at: 2026, events: ["Joins Schemathics as a Creative Specialist", "Leads generative-AI creative projects and builds the team's internal tools"] },
   ];
   const CV = [
     { title: "Timeline", timeline: true },
     { title: "Experience", rows: [
-      ["2019 → Now", "Freelance Designer", "Branding and product design for independent clients."],
-      ["2024 → 2025", "Motion Designer · Kulaitzuv Magazine", "Animated story transitions, Reels animations and promotional content across the college."],
+      ["2026 → Now", "Creative Specialist · Schemathics", "Lead the team's day-to-day creative work at a performance-marketing company. Create paid-social ads built around ROI and KPIs (CTR, CPA, ROAS), including winning creatives that beat the account benchmarks and get scaled. Shape creative concepts across design, motion and generative AI, and build internal tools with AI (Claude, MCP servers) that speed up production."],
+      ["2024 → 2025", "Motion Designer · Kulaitzuv, HIT student magazine", "Designed motion graphics and animated content for the magazine\'s social media, including Reels, and promotional visuals displayed across campus."],
+      ["2019 → 2025", "Freelance Graphic Designer", "Editorial and print (company magazines, product catalogs), branding, social, newsletter and LinkedIn content for companies."],
     ] },
     { title: "Education", rows: [
-      ["Class of 2025", "B.Des. Visual Communication · HIT", "Holon Institute of Technology. Graduated with high honors for the final project Anemoia."],
+      ["Class of 2025", "B.Des. Visual Communication · HIT", "Holon Institute of Technology. Excellence Award for the final project Anemoia, Graduate Exhibition 2025."],
     ] },
     // each discipline points at the projects that show it
     { title: "Disciplines", skills: [
@@ -1219,10 +1220,14 @@
       ["Generative art", ["anemoia"]],
     ] },
     { title: "Tools", rows: [
+      ["AI platforms", "Higgsfield · Runway · Midjourney"],
+      ["AI models", "Kling · Seedance · model evaluation and selection"],
+      ["Performance", "Paid-social ad creative · KPIs and ROI (CTR, CPA, ROAS) · winning-creative analysis · lead-generation funnels"],
+      ["AI & tech", "Claude and other LLMs · MCP servers · AI-assisted internal tools"],
       ["Adobe", "After Effects · Premiere Pro · Illustrator · Photoshop · InDesign"],
-      ["Other", "Figma"],
+      ["Other", "DaVinci Resolve · Figma"],
     ] },
-    { title: "Languages", langs: [["Hebrew", 3, "Fluent"], ["English", 3, "Fluent"], ["Russian", 1, "Basic"]] },
+    { title: "Languages", langs: [["Hebrew", 3, "Native"], ["English", 3, "Full"], ["Russian", 1, "Basic"]] },
   ];
 
   // a pixel heart, like the ones on Noa's first resume
@@ -1254,7 +1259,7 @@
                 <button class="cvx__toggle" type="button" aria-expanded="false" aria-controls="cvx-body">
                   <span class="cvx__t">Resume</span><span class="cvx__state mono"><span class="cvx__open">Expand</span><span class="cvx__close">Collapse</span><i aria-hidden="true"></i></span>
                 </button>
-                <a class="cvx__pdf mono" href="${asset("Resume-Noa-Yaakobovitz.pdf")}" download data-cursor="pdf">PDF ↓</a>
+                <a class="cvx__pdf mono" href="${asset("Resume-Noa-Yaakobovitz.pdf")}?v=20261201i" download data-cursor="pdf">PDF ↓</a>
               </div>
               <div class="cvx__body" id="cvx-body" inert>
                 <div class="cvx__inner">
