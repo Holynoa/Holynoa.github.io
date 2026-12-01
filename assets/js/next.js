@@ -1203,9 +1203,9 @@
   const CV = [
     { title: "Timeline", timeline: true },
     { title: "Experience", rows: [
-      ["2026 → Now", "Creative Specialist · Schemathics", "Lead generative-AI creative projects from concept to delivery, guide the team on AI tools and workflows, and build internal tools and interfaces (Claude, MCP servers, APIs) that speed up production."],
+      ["2026 → Now", "Creative Specialist · Schemathics", "Lead generative-AI creative projects from concept to delivery, guide the team on AI tools and workflows, and build internal tools and interfaces with AI (Claude, MCP servers) that speed up production."],
       ["2024 → 2025", "Motion Designer · Kulaitzuv, HIT student magazine", "Animated story transitions, Reels animations and promotional content across the college."],
-      ["2019 → 2025", "Freelance Graphic Designer", "Editorial and print (company magazines, product catalogs), branding, social, newsletter and LinkedIn content for companies in insurance and industry."],
+      ["2019 → 2025", "Freelance Graphic Designer", "Editorial and print (company magazines, product catalogs), branding, social, newsletter and LinkedIn content for companies in insurance and industrial equipment."],
     ] },
     { title: "Education", rows: [
       ["Class of 2025", "B.Des. Visual Communication · HIT", "Holon Institute of Technology. Final project Anemoia received the Outstanding Project award at the 2025 graduate exhibition."],
@@ -1220,10 +1220,11 @@
       ["Generative art", ["anemoia"]],
     ] },
     { title: "Tools", rows: [
-      ["Generative AI", "Higgsfield · Kling · Runway · Midjourney"],
-      ["AI & tech", "Claude and other LLMs · MCP servers · API integrations · AI-assisted web tools"],
+      ["AI platforms", "Higgsfield · Runway · Midjourney"],
+      ["AI models", "Kling · Seedance · model evaluation and selection"],
+      ["AI & tech", "Claude and other LLMs · MCP servers · AI-assisted internal tools"],
       ["Adobe", "After Effects · Premiere Pro · Illustrator · Photoshop · InDesign"],
-      ["Other", "Figma"],
+      ["Other", "DaVinci Resolve · Figma"],
     ] },
     { title: "Languages", langs: [["Hebrew", 3, "Native"], ["English", 3, "Full"], ["Russian", 1, "Basic"]] },
   ];
@@ -1257,7 +1258,7 @@
                 <button class="cvx__toggle" type="button" aria-expanded="false" aria-controls="cvx-body">
                   <span class="cvx__t">Resume</span><span class="cvx__state mono"><span class="cvx__open">Expand</span><span class="cvx__close">Collapse</span><i aria-hidden="true"></i></span>
                 </button>
-                <a class="cvx__pdf mono" href="${asset("Resume-Noa-Yaakobovitz.pdf")}?v=20261201" download data-cursor="pdf">PDF ↓</a>
+                <a class="cvx__pdf mono" href="${asset("Resume-Noa-Yaakobovitz.pdf")}?v=20261201c" download data-cursor="pdf">PDF ↓</a>
               </div>
               <div class="cvx__body" id="cvx-body" inert>
                 <div class="cvx__inner">
